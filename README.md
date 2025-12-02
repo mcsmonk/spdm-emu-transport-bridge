@@ -1,6 +1,6 @@
 # spdm-emu-transport-bridge
 
-This repository provides a simple bridge application that connects the SPDM-EMU client socket to an actual physical transport layer.
+This repository provides a simple bridge application that connects the [DMTF/spdm-emu](https://github.com/dmtf/spdm-emu) client socket to an actual physical transport layer.
 Currently, only the DOE transport layer is supported.
 
 ## build
